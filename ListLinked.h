@@ -148,4 +148,4 @@ class ListLinked : public List<T> {
 	}	
 };
 
-#endif LIST_LINKED_H
+#endif// LIST_LINKED_H
